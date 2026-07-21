@@ -1,0 +1,150 @@
+{
+  "Software Developer": {
+    "required_skills": [
+      "Git & Version Control",
+      "Python Programming",
+      "Java Programming",
+      "Data Structures & Algorithms",
+      "SQL Databases",
+      "Software Testing & QA",
+      "Object-Oriented Programming (OOP)"
+    ]
+  },
+  "AI Engineer": {
+    "required_skills": [
+      "Python Programming",
+      "Deep Learning",
+      "PyTorch & TensorFlow",
+      "NLP & Large Language Models",
+      "Computer Vision",
+      "Git & Version Control",
+      "Machine Learning"
+    ]
+  },
+  "Data Scientist": {
+    "required_skills": [
+      "Python Programming",
+      "SQL Databases",
+      "Probability & Statistics",
+      "Machine Learning",
+      "Data Visualization",
+      "Pandas & NumPy",
+      "Data Cleaning & Wrangling"
+    ]
+  },
+  "Cybersecurity Analyst": {
+    "required_skills": [
+      "Network Security",
+      "Cryptography",
+      "Linux & Bash Scripting",
+      "Cybersecurity Practices (Pentesting)",
+      "Software Testing & QA"
+    ]
+  },
+  "Cloud Engineer": {
+    "required_skills": [
+      "AWS (Amazon Web Services)",
+      "Docker Containers",
+      "Kubernetes Orchestration",
+      "Linux & Bash Scripting",
+      "Terraform (IaC)",
+      "Cloud Architecture",
+      "Network Security"
+    ]
+  },
+  "DevOps Engineer": {
+    "required_skills": [
+      "Docker Containers",
+      "Kubernetes Orchestration",
+      "CI/CD Pipelines (Jenkins)",
+      "Git & Version Control",
+      "Linux & Bash Scripting",
+      "Terraform (IaC)",
+      "Ansible Configuration"
+    ]
+  },
+  "UI/UX Designer": {
+    "required_skills": [
+      "UI/UX Design Tools (Figma)",
+      "UX Research & Usability Testing",
+      "Visual Design & Wireframing",
+      "HTML & CSS",
+      "Responsive Web Design"
+    ]
+  },
+  "Full Stack Developer": {
+    "required_skills": [
+      "JavaScript Programming",
+      "HTML & CSS",
+      "React.js",
+      "Node.js & Express.js",
+      "NoSQL Databases (MongoDB)",
+      "Git & Version Control",
+      "SQL Databases",
+      "RESTful APIs"
+    ]
+  },
+  "Android Developer": {
+    "required_skills": [
+      "Kotlin Programming",
+      "Java Programming",
+      "Android Development (SDK)",
+      "Git & Version Control",
+      "RESTful APIs",
+      "Data Structures & Algorithms"
+    ]
+  },
+  "Data Analyst": {
+    "required_skills": [
+      "SQL Databases",
+      "Excel & Data Analysis",
+      "Tableau & Power BI",
+      "Probability & Statistics",
+      "Python Programming",
+      "Data Visualization"
+    ]
+  },
+  "Machine Learning Engineer": {
+    "required_skills": [
+      "Python Programming",
+      "Machine Learning",
+      "scikit-learn",
+      "Probability & Statistics",
+      "PyTorch & TensorFlow",
+      "Git & Version Control",
+      "MLOps"
+    ]
+  },
+  "Backend Developer": {
+    "required_skills": [
+      "Python Programming",
+      "Django & Flask",
+      "SQL Databases",
+      "PostgreSQL",
+      "RESTful APIs",
+      "Git & Version Control",
+      "Docker Containers",
+      "Redis Caching"
+    ]
+  },
+  "Frontend Developer": {
+    "required_skills": [
+      "HTML & CSS",
+      "JavaScript Programming",
+      "React.js",
+      "Git & Version Control",
+      "Responsive Web Design",
+      "RESTful APIs"
+    ]
+  },
+  "QA Automation Engineer": {
+    "required_skills": [
+      "Test Automation (Selenium)",
+      "Python Programming",
+      "Software Testing & QA",
+      "Git & Version Control",
+      "CI/CD Pipelines (Jenkins)",
+      "JIRA & Agile PM"
+    ]
+  }
+}

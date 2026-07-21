@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Skill Gap Analyzer - Identify missing skills for your dream tech role and generate a personalized, week-by-week learning roadmap with real courses and certifications.">
+    <title>{% block title %}AI Skill Gap Analyzer{% endblock %}</title>
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-container">
+            <a href="/" class="app-logo">
+                <i class="fa-solid fa-wand-magic-sparkles logo-icon"></i>
+                <span class="logo-text">AI Skill Gap <span class="accent-text">Analyzer</span></span>
+            </a>
+            <nav class="app-nav">
+                <a href="/" class="nav-link"><i class="fa-solid fa-home"></i> Home</a>
+                <a href="https://github.com" target="_blank" class="nav-link"><i class="fa-brands fa-github"></i> Repository</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <div class="main-container">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 AI Skill Gap Analyzer. Empowering students with tailored career pathways.</p>
+            <p class="footer-subtext">Powered by local TF-IDF matching and pdfplumber. 100% Stateless.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+
+{% block title %}Analysis Results - AI Skill Gap Analyzer{% endblock %}
+
+{% block content %}
+<div class="results-header">
+    <a href="/" class="back-link"><i class="fa-solid fa-arrow-left"></i> Analyze Another Role</a>
+    <h1 class="results-title">Skill Analysis: <span class="gradient-text">{{ job_role }}</span></h1>
+    <p class="results-subtitle">Here is your tailored readiness report, learning roadmap, and certification guide.</p>
+</div>
+
+<!-- Key Metrics Row -->
+<div class="metrics-row">
+    <!-- Match Percentage Card -->
+    <div class="metric-card match-card glass-panel">
+        <h3 class="card-subtitle">Overall Readiness</h3>
+        <div class="percentage-display-container">
+            <span class="percentage-number">{{ match_percentage }}%</span>
+            <div class="progress-bar-outer">
+                <div class="progress-bar-inner" style="width: {{ match_percentage }}%"></div>
+            </div>
+        </div>
+        <p class="metric-summary">
+            {% if match_percentage >= 80 %}
+                Excellent! You are highly qualified for this role. Only a few gaps to close.
+            {% elif match_percentage >= 50 %}
+                Good progress! You have a solid foundation but need to acquire some core skills.
+            {% else %}
+                Early stage. Focus on building the foundational missing skills in the roadmap below.
+            {% endif %}
+        </p>
+    </div>
+
+    <!-- Count Summary Card -->
+    <div class="metric-card counts-card glass-panel">
+        <div class="count-item matched-count">
+            <div class="count-circle text-success">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="count-details">
+                <span class="count-number">{{ matched_skills|length }}</span>
+                <span class="count-label">Matched Skills</span>
+            </div>
+        </div>
+        <div class="count-item missing-count">
+            <div class="count-circle text-warning">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <div class="count-details">
+                <span class="count-number">{{ missing_skills|length }}</span>
+                <span class="count-label">Missing Skills</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Skills Split Section -->
+<div class="sections-grid">
+    <!-- Matched Skills -->
+    <div class="skills-column glass-panel">
+        <h3 class="section-title text-success"><i class="fa-solid fa-circle-check"></i> Matched Skills</h3>
+        {% if matched_skills %}
+        <ul class="skills-list">
+            {% for skill in matched_skills %}
+            <li class="skill-tag matched-tag">
+                <span class="skill-name">{{ skill }}</span>
+                <span class="badge badge-success">Match ({{ scores[skill] }})</span>
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p class="empty-state">No matching skills detected. Expand your description or check for typos.</p>
+        {% endif %}
+    </div>
+
+    <!-- Missing Skills -->
+    <div class="skills-column glass-panel">
+        <h3 class="section-title text-warning"><i class="fa-solid fa-circle-xmark"></i> Missing Skills</h3>
+        {% if missing_skills %}
+        <ul class="skills-list">
+            {% for skill in missing_skills %}
+            <li class="skill-tag missing-tag">
+                <span class="skill-name">{{ skill }}</span>
+                <span class="badge badge-warning">Missing ({{ scores[skill] }})</span>
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p class="empty-state text-success">Congratulations! You have matched all required skills for this role.</p>
+        {% endif %}
+    </div>
+</div>
+
+<!-- Week-by-Week Learning Roadmap -->
+{% if missing_skills %}
+<div class="roadmap-section glass-panel">
+    <div class="roadmap-header">
+        <h2 class="section-title"><i class="fa-solid fa-route"></i> Personalized Learning Roadmap</h2>
+        <span class="total-weeks-badge"><i class="fa-solid fa-calendar-days"></i> {{ total_weeks }} Weeks Total</span>
+    </div>
+    
+    <div class="timeline">
+        {% for step in roadmap_steps %}
+        <div class="timeline-item">
+            <div class="timeline-marker">
+                <span class="step-num">{{ loop.index }}</span>
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-header-row">
+                    <h4 class="timeline-step-weeks">Week {{ step.start_week }} - {{ step.end_week }}</h4>
+                    <span class="duration-pill">{{ step.duration }} week{% if step.duration > 1 %}s{% endif %}</span>
+                </div>
+                <h3 class="timeline-step-title">{{ step.skill }}</h3>
+                <p class="timeline-step-desc">Focus on mastering the fundamentals, patterns, and practical applications of {{ step.skill }}. See course recommendations below to start learning.</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<!-- Course Recommendations -->
+<div class="courses-section glass-panel">
+    <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Recommended Courses</h2>
+    <p class="section-subtitle">Accelerate your learning for each missing skill with these top-tier, real-world educational resources.</p>
+    
+    {% for skill, skill_courses in recommended_courses.items() %}
+    <div class="skill-courses-group">
+        <h3 class="skill-group-title"><i class="fa-solid fa-book-open text-accent"></i> Courses for <span class="highlight">{{ skill }}</span></h3>
+        <div class="courses-grid">
+            {% for course in skill_courses %}
+            <div class="course-card">
+                <div class="course-badge {{ course.type | lower }}">{{ course.type }}</div>
+                <h4 class="course-title">{{ course.title }}</h4>
+                <div class="course-meta">
+                    <p class="course-instructor"><i class="fa-solid fa-chalkboard-user"></i> {{ course.instructor }}</p>
+                    <p class="course-platform"><i class="fa-solid fa-laptop-code"></i> {{ course.platform }}</p>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endif %}
+
+<!-- Certification Recommendations -->
+<div class="certifications-section glass-panel">
+    <h2 class="section-title"><i class="fa-solid fa-award"></i> Industry Certifications</h2>
+    <p class="section-subtitle">Boost your resume credibility by preparing for and achieving these recognized credentials for {{ job_role }}.</p>
+    
+    {% if certifications %}
+    <div class="certifications-grid">
+        {% for cert in certifications %}
+        <div class="cert-card">
+            <div class="cert-icon-container">
+                <i class="fa-solid fa-shield-halved cert-icon"></i>
+            </div>
+            <div class="cert-details">
+                <h4 class="cert-name">{{ cert }}</h4>
+                <span class="cert-badge">Verified Credential</span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="empty-state">No standard certifications mapped for this role.</p>
+    {% endif %}
+</div>
+
+<div class="actions-footer">
+    <a href="/" class="cta-button"><i class="fa-solid fa-rotate-left"></i> Start a New Analysis</a>
+</div>
+{% endblock %}

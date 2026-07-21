@@ -1,0 +1,962 @@
+{
+  "Git & Version Control": [
+    {
+      "title": "Version Control with Git",
+      "instructor": "Atlassian",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Git Complete: The Definitive, Step-by-Step Guide",
+      "instructor": "Jason Taylor",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Learn Git & GitHub Course - Beginner to Advanced",
+      "instructor": "freeCodeCamp",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "Python Programming": [
+    {
+      "title": "Programming for Everybody (Getting Started with Python)",
+      "instructor": "Charles Severance",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Complete Python Bootcamp From Zero to Hero",
+      "instructor": "Jose Portilla",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Python Programming Track",
+      "instructor": "Interactive Labs",
+      "platform": "DataCamp",
+      "type": "Practical"
+    }
+  ],
+  "Java Programming": [
+    {
+      "title": "Java Programming I & II",
+      "instructor": "University of Helsinki",
+      "platform": "MOOC.fi",
+      "type": "Free"
+    },
+    {
+      "title": "Java 17 Masterclass: Start Coding in 2024",
+      "instructor": "Tim Buchalka",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Java OOP and Interfaces Course",
+      "instructor": "JetBrains Academy",
+      "platform": "Hyperskill",
+      "type": "Practical"
+    }
+  ],
+  "Data Structures & Algorithms": [
+    {
+      "title": "Algorithms, Part I & II",
+      "instructor": "Robert Sedgewick",
+      "platform": "Coursera",
+      "type": "Free"
+    },
+    {
+      "title": "Master the Coding Interview: Data Structures + Algorithms",
+      "instructor": "Andrei Neagoie",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Data Structures and Algorithms in Python",
+      "instructor": "LeetCode / freeCodeCamp",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "SQL Databases": [
+    {
+      "title": "Introduction to Structured Query Language (SQL)",
+      "instructor": "Charles Severance",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "The Complete SQL Bootcamp",
+      "instructor": "Jose Portilla",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "SQL Tutorial: Interactive DB Exercises",
+      "instructor": "Mode Analytics",
+      "platform": "Mode",
+      "type": "Practical"
+    }
+  ],
+  "Software Testing & QA": [
+    {
+      "title": "Introduction to Software Testing",
+      "instructor": "University of Minnesota",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Software Testing Masterclass (Manual + Automation)",
+      "instructor": "Tapan Kumar",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Unit Testing & QA Practices with Python",
+      "instructor": "ArjanCodes",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "Object-Oriented Programming (OOP)": [
+    {
+      "title": "Object Oriented Programming in Java",
+      "instructor": "Duke University",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "OOP in Python: Build Real World Projects",
+      "instructor": "Fredrik Johansson",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Learn OOP Design Patterns interactively",
+      "instructor": "Refactoring.Guru",
+      "platform": "Refactoring.Guru",
+      "type": "Practical"
+    }
+  ],
+  "Deep Learning": [
+    {
+      "title": "Deep Learning Specialization",
+      "instructor": "Andrew Ng",
+      "platform": "Coursera",
+      "type": "Paid (Free to Audit)"
+    },
+    {
+      "title": "Deep Learning A-Z: Hands-On Artificial Neural Networks",
+      "instructor": "Kirill Eremenko",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Practical Deep Learning for Coders",
+      "instructor": "Jeremy Howard",
+      "platform": "fast.ai",
+      "type": "Free/Practical"
+    }
+  ],
+  "PyTorch & TensorFlow": [
+    {
+      "title": "PyTorch for Deep Learning Bootcamp",
+      "instructor": "Daniel Bourke",
+      "platform": "YouTube/freeCodeCamp",
+      "type": "Free"
+    },
+    {
+      "title": "DeepLearning.AI TensorFlow Developer Professional Certificate",
+      "instructor": "Laurence Moroney",
+      "platform": "Coursera",
+      "type": "Paid"
+    },
+    {
+      "title": "Zero to Mastery Learn PyTorch",
+      "instructor": "Daniel Bourke",
+      "platform": "ZeroToMastery",
+      "type": "Practical"
+    }
+  ],
+  "NLP & Large Language Models": [
+    {
+      "title": "Natural Language Processing Specialization",
+      "instructor": "Younes Bensouda Mourri",
+      "platform": "Coursera",
+      "type": "Paid"
+    },
+    {
+      "title": "Generative AI with Large Language Models",
+      "instructor": "Antje Barth",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Hugging Face NLP Course",
+      "instructor": "Hugging Face Team",
+      "platform": "Hugging Face",
+      "type": "Practical"
+    }
+  ],
+  "Computer Vision": [
+    {
+      "title": "Introduction to Computer Vision",
+      "instructor": "Georgia Tech",
+      "platform": "Udacity",
+      "type": "Free"
+    },
+    {
+      "title": "Computer Vision A-Z: OpenCV, SSD & GANs",
+      "instructor": "Hadelin de Ponteves",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "OpenCV Python Tutorial for Beginners",
+      "instructor": "Programming Knowledge",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "Machine Learning": [
+    {
+      "title": "Machine Learning Specialization",
+      "instructor": "Andrew Ng",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Machine Learning A-Z: AI, Python & R",
+      "instructor": "Kirill Eremenko",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Machine Learning Zoomcamp",
+      "instructor": "Alexey Grigorev",
+      "platform": "DataTalks.Club",
+      "type": "Practical"
+    }
+  ],
+  "Probability & Statistics": [
+    {
+      "title": "Introduction to Statistics",
+      "instructor": "Guenther Walther",
+      "platform": "Coursera",
+      "type": "Free"
+    },
+    {
+      "title": "Statistics for Data Science and Business Analysis",
+      "instructor": "365 Careers",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Interactive Probability and Statistics Lessons",
+      "instructor": "Khan Academy",
+      "platform": "Khan Academy",
+      "type": "Practical"
+    }
+  ],
+  "Data Visualization": [
+    {
+      "title": "Data Visualization with Python",
+      "instructor": "IBM",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Python Data Visualization Bootcamp (Matplotlib & Seaborn)",
+      "instructor": "Jose Portilla",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Beautiful Data Visualizations in Python Practice",
+      "instructor": "Real Python",
+      "platform": "Real Python",
+      "type": "Practical"
+    }
+  ],
+  "Pandas & NumPy": [
+    {
+      "title": "Data Analysis with Python (Pandas & NumPy)",
+      "instructor": "Jovian.ai",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Data Analysis with Pandas and Python",
+      "instructor": "Boris Paskhaver",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Interactive Pandas Tutorials",
+      "instructor": "Kaggle Course",
+      "platform": "Kaggle",
+      "type": "Practical"
+    }
+  ],
+  "Data Cleaning & Wrangling": [
+    {
+      "title": "Data Wrangling & Cleaning with Python",
+      "instructor": "DataCamp Team",
+      "platform": "DataCamp",
+      "type": "Paid/Subscription"
+    },
+    {
+      "title": "Data Cleaning Course",
+      "instructor": "Rachael Tatman",
+      "platform": "Kaggle",
+      "type": "Free"
+    },
+    {
+      "title": "Data Wrangling with Python",
+      "instructor": "Real Python",
+      "platform": "Real Python",
+      "type": "Practical"
+    }
+  ],
+  "Network Security": [
+    {
+      "title": "Introduction to IT & Cybersecurity (Network Security module)",
+      "instructor": "Cybrary",
+      "platform": "Cybrary",
+      "type": "Free"
+    },
+    {
+      "title": "CompTIA Network+ (N10-008) Complete Course",
+      "instructor": "Jason Dion",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Wireshark Packet Analysis Tutorial",
+      "instructor": "Chris Greer",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "Cryptography": [
+    {
+      "title": "Cryptography I",
+      "instructor": "Dan Boneh",
+      "platform": "Coursera",
+      "type": "Free"
+    },
+    {
+      "title": "Introduction to Cryptography and Security",
+      "instructor": "Christof Paar",
+      "platform": "YouTube / Uni-Heidelberg",
+      "type": "Free"
+    },
+    {
+      "title": "Practical Cryptography in Python",
+      "instructor": "Cryptography.io",
+      "platform": "Real Python",
+      "type": "Practical"
+    }
+  ],
+  "Linux & Bash Scripting": [
+    {
+      "title": "Linux Command Line Basics",
+      "instructor": "Jason Cannon",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Learn Linux & Bash Scripting from Scratch",
+      "instructor": "freeCodeCamp",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Linux Survival - Interactive Tutorial",
+      "instructor": "LinuxSurvival",
+      "platform": "LinuxSurvival.com",
+      "type": "Practical"
+    }
+  ],
+  "Cybersecurity Practices (Pentesting)": [
+    {
+      "title": "Penetration Testing, Incident Response and Forensics",
+      "instructor": "IBM",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Practical Ethical Hacking - The Complete Course",
+      "instructor": "Heath Adams (TCM)",
+      "platform": "TCM Security Academy",
+      "type": "Paid"
+    },
+    {
+      "title": "Hands-On Pentesting Labs",
+      "instructor": "TryHackMe / HackTheBox",
+      "platform": "TryHackMe",
+      "type": "Practical"
+    }
+  ],
+  "AWS (Amazon Web Services)": [
+    {
+      "title": "AWS Certified Cloud Practitioner Training",
+      "instructor": "Andrew Brown",
+      "platform": "freeCodeCamp / YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Ultimate AWS Certified Solutions Architect Associate",
+      "instructor": "Stephane Maarek",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "AWS Hands-On Tutorials & Labs",
+      "instructor": "AWS Training Portal",
+      "platform": "AWS Skill Builder",
+      "type": "Practical"
+    }
+  ],
+  "Docker Containers": [
+    {
+      "title": "Docker for Beginners",
+      "instructor": "KodeKloud",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Docker Mastery: with Kubernetes & Swarm from a Docker Captain",
+      "instructor": "Bret Fisher",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Interactive Play with Docker Labs",
+      "instructor": "Docker Community",
+      "platform": "Play-with-Docker",
+      "type": "Practical"
+    }
+  ],
+  "Kubernetes Orchestration": [
+    {
+      "title": "Kubernetes for Beginners",
+      "instructor": "Mumshad Mannambeth",
+      "platform": "KodeKloud",
+      "type": "Paid"
+    },
+    {
+      "title": "Kubernetes Crash Course for Busy Professionals",
+      "instructor": "TechWorld with Nana",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Interactive Kubernetes Labs",
+      "instructor": "Katakoda / Killercoda",
+      "platform": "Killercoda",
+      "type": "Practical"
+    }
+  ],
+  "Terraform (IaC)": [
+    {
+      "title": "HashiCorp Terraform Associate Training Course",
+      "instructor": "Andrew Brown",
+      "platform": "freeCodeCamp",
+      "type": "Free"
+    },
+    {
+      "title": "Terraform on AWS with IaC DevOps Projects",
+      "instructor": "Kalyan Reddy",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "HashiCorp Terraform Tutorials",
+      "instructor": "HashiCorp",
+      "platform": "HashiCorp Learn",
+      "type": "Practical"
+    }
+  ],
+  "Cloud Architecture": [
+    {
+      "title": "Google Cloud Professional Cloud Architect Course",
+      "instructor": "Google Cloud",
+      "platform": "Coursera",
+      "type": "Paid/Audit"
+    },
+    {
+      "title": "Designing AWS Architectures",
+      "instructor": "Stephane Maarek",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "AWS Well-Architected Framework Labs",
+      "instructor": "AWS Security Teams",
+      "platform": "AWS Labs",
+      "type": "Practical"
+    }
+  ],
+  "CI/CD Pipelines (Jenkins)": [
+    {
+      "title": "CI/CD & Jenkins Crash Course",
+      "instructor": "TechWorld with Nana",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Jenkins, From Zero To Hero: Become a DevOps Jenkins Master",
+      "instructor": "Ricardo Andre Gonzalez",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Build a CI/CD Pipeline from Scratch Project",
+      "instructor": "DevOps Directive",
+      "platform": "GitHub Projects",
+      "type": "Practical"
+    }
+  ],
+  "Ansible Configuration": [
+    {
+      "title": "Ansible for Beginners Course",
+      "instructor": "Mumshad Mannambeth",
+      "platform": "KodeKloud",
+      "type": "Paid"
+    },
+    {
+      "title": "Ansible Crash Course",
+      "instructor": "Jeff Geerling",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Automating Server Deployments with Ansible",
+      "instructor": "Jeff Geerling",
+      "platform": "GitHub Projects",
+      "type": "Practical"
+    }
+  ],
+  "UI/UX Design Tools (Figma)": [
+    {
+      "title": "Learn Figma for UI/UX Design - Tutorial for Beginners",
+      "instructor": "Caleb Kingston",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Figma UI UX Design Essentials",
+      "instructor": "Daniel Walter Scott",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Figma Design Challenges and Community Files",
+      "instructor": "Figma Design Advocates",
+      "platform": "Figma",
+      "type": "Practical"
+    }
+  ],
+  "UX Research & Usability Testing": [
+    {
+      "title": "User Research and Design",
+      "instructor": "University of Minnesota",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Conduct UX Research and Test Early Concepts",
+      "instructor": "Google UX Team",
+      "platform": "Coursera",
+      "type": "Paid"
+    },
+    {
+      "title": "Usability Testing Hands-on Guide",
+      "instructor": "Nielsen Norman Group",
+      "platform": "NNGroup.com",
+      "type": "Practical"
+    }
+  ],
+  "Visual Design & Wireframing": [
+    {
+      "title": "Visual Design Principles and Wireframing",
+      "instructor": "Interaction Design Foundation",
+      "platform": "IxDF",
+      "type": "Paid/Subscription"
+    },
+    {
+      "title": "Wireframing with Balsamiq and Figma",
+      "instructor": "Balsamiq Tutorials",
+      "platform": "Balsamiq Academy",
+      "type": "Free"
+    },
+    {
+      "title": "Visual Design Portfolio Projects",
+      "instructor": "Meta UX Team",
+      "platform": "Coursera",
+      "type": "Practical"
+    }
+  ],
+  "JavaScript Programming": [
+    {
+      "title": "JavaScript Algorithms and Data Structures",
+      "instructor": "freeCodeCamp",
+      "platform": "freeCodeCamp",
+      "type": "Free"
+    },
+    {
+      "title": "The Complete JavaScript Course: From Zero to Expert!",
+      "instructor": "Jonas Schmedtmann",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Just JavaScript",
+      "instructor": "Dan Abramov",
+      "platform": "JustJavaScript.com",
+      "type": "Practical"
+    }
+  ],
+  "HTML & CSS": [
+    {
+      "title": "Responsive Web Design Certification",
+      "instructor": "freeCodeCamp",
+      "platform": "freeCodeCamp",
+      "type": "Free"
+    },
+    {
+      "title": "CSS - The Complete Guide (Flexbox, Grid, Sass)",
+      "instructor": "Maximilian Schwarzmüller",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Frontend Mentor HTML/CSS Challenges",
+      "instructor": "Frontend Mentor Team",
+      "platform": "Frontend Mentor",
+      "type": "Practical"
+    }
+  ],
+  "React.js": [
+    {
+      "title": "React Course for Beginners (Learn React 18)",
+      "instructor": "Bob Ziroll",
+      "platform": "Scrimba",
+      "type": "Free"
+    },
+    {
+      "title": "Ultimate React Course (Redux, Next.js, Routing)",
+      "instructor": "Jonas Schmedtmann",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "React.dev Interactive Documentation Challenges",
+      "instructor": "React Team",
+      "platform": "React Docs",
+      "type": "Practical"
+    }
+  ],
+  "Node.js & Express.js": [
+    {
+      "title": "Node.js & Express.js Course for Beginners",
+      "instructor": "John Smilga",
+      "platform": "YouTube / freeCodeCamp",
+      "type": "Free"
+    },
+    {
+      "title": "Node.js, Express, MongoDB & More: The Complete Bootcamp",
+      "instructor": "Jonas Schmedtmann",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Build a REST API with Express",
+      "instructor": "Web Dev Simplified",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "NoSQL Databases (MongoDB)": [
+    {
+      "title": "MongoDB Basics",
+      "instructor": "MongoDB University",
+      "platform": "MongoDB",
+      "type": "Free"
+    },
+    {
+      "title": "The Complete MongoDB Developer Course",
+      "instructor": "Maximilian Schwarzmüller",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Designing NoSQL Schemas in MongoDB",
+      "instructor": "MongoDB Inc",
+      "platform": "MongoDB Atlas",
+      "type": "Practical"
+    }
+  ],
+  "RESTful APIs": [
+    {
+      "title": "REST APIs with Flask and Python",
+      "instructor": "Jose Salvatierra",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Design of Web APIs",
+      "instructor": "Arnaud Lauret",
+      "platform": "Manning Publications",
+      "type": "Paid"
+    },
+    {
+      "title": "Postman API Fundamentals Student Badge",
+      "instructor": "Postman Team",
+      "platform": "Postman Academy",
+      "type": "Free/Practical"
+    }
+  ],
+  "Kotlin Programming": [
+    {
+      "title": "Kotlin Bootcamp for Programmers",
+      "instructor": "Google Developers",
+      "platform": "Udacity",
+      "type": "Free"
+    },
+    {
+      "title": "Kotlin for Java Developers",
+      "instructor": "JetBrains Team",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Kotlin Koans Interactive Exercises",
+      "instructor": "JetBrains",
+      "platform": "Kotlinlang.org",
+      "type": "Practical"
+    }
+  ],
+  "Android Development (SDK)": [
+    {
+      "title": "Android Basics with Compose",
+      "instructor": "Google Developers",
+      "platform": "Android Developer Portal",
+      "type": "Free"
+    },
+    {
+      "title": "The Complete Android Oreo Developer Course",
+      "instructor": "Rob Percival",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Build 10 Android Apps from Scratch",
+      "instructor": "Philipp Lackner",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "Excel & Data Analysis": [
+    {
+      "title": "Excel Skills for Business Specialization",
+      "instructor": "Macquarie University",
+      "platform": "Coursera",
+      "type": "Paid/Audit"
+    },
+    {
+      "title": "Microsoft Excel - Excel from Beginner to Advanced",
+      "instructor": "Kyle Pew",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Data Analysis in Excel Projects",
+      "instructor": "Alex The Analyst",
+      "platform": "YouTube",
+      "type": "Free/Practical"
+    }
+  ],
+  "Tableau & Power BI": [
+    {
+      "title": "Data Visualization with Tableau Specialization",
+      "instructor": "UC Davis",
+      "platform": "Coursera",
+      "type": "Paid/Audit"
+    },
+    {
+      "title": "Microsoft Power BI Desktop for Business Intelligence",
+      "instructor": "Maven Analytics",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Build a Tableau Portfolio Dashboard from Scratch",
+      "instructor": "Alex The Analyst",
+      "platform": "YouTube",
+      "type": "Free/Practical"
+    }
+  ],
+  "scikit-learn": [
+    {
+      "title": "Introduction to Machine Learning with scikit-learn",
+      "instructor": "Olivier Grisel",
+      "platform": "Inria/Fun-MOOC",
+      "type": "Free"
+    },
+    {
+      "title": "Machine Learning with Python and scikit-learn",
+      "instructor": "Jovian.ai",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "scikit-learn tutorials and quickstarts",
+      "instructor": "scikit-learn core contributors",
+      "platform": "scikit-learn.org",
+      "type": "Practical"
+    }
+  ],
+  "MLOps": [
+    {
+      "title": "Machine Learning Engineering for Production (MLOps)",
+      "instructor": "Andrew Ng",
+      "platform": "Coursera",
+      "type": "Paid"
+    },
+    {
+      "title": "Made With ML: MLOps Course",
+      "instructor": "Goku Mohandas",
+      "platform": "madewithml.com",
+      "type": "Free"
+    },
+    {
+      "title": "MLOps Zoomcamp",
+      "instructor": "Alexey Grigorev",
+      "platform": "DataTalks.Club",
+      "type": "Practical"
+    }
+  ],
+  "Django & Flask": [
+    {
+      "title": "Python Django Tutorial for Beginners",
+      "instructor": "Corey Schafer",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Python and Django Full Stack Web Developer Bootcamp",
+      "instructor": "Jose Portilla",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Flask Web Development Course (Beg-to-Adv)",
+      "instructor": "Codemy.com",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "PostgreSQL": [
+    {
+      "title": "PostgreSQL Tutorial for Beginners",
+      "instructor": "Amigoscode",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "SQL and PostgreSQL: The Complete Developer's Guide",
+      "instructor": "Stephen Grider",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Interactive Postgres Exercises",
+      "instructor": "pgexercises.com",
+      "platform": "pgexercises.com",
+      "type": "Practical"
+    }
+  ],
+  "Redis Caching": [
+    {
+      "title": "Redis University RU101: Introduction to Redis Data Structures",
+      "instructor": "Redis Developer Relations",
+      "platform": "Redis University",
+      "type": "Free"
+    },
+    {
+      "title": "Redis - The Complete Developer's Guide",
+      "instructor": "Stephen Grider",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Caching Strategies with Redis in Node.js/Python",
+      "instructor": "Hussein Nasser",
+      "platform": "YouTube",
+      "type": "Practical"
+    }
+  ],
+  "Responsive Web Design": [
+    {
+      "title": "Conquering Responsive Layouts",
+      "instructor": "Kevin Powell",
+      "platform": "KevinPowell.co",
+      "type": "Free"
+    },
+    {
+      "title": "CSS Grid & Flexbox Masterclass",
+      "instructor": "Jonas Schmedtmann",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "CSS Flexbox and Grid Interactive Games (Flexbox Froggy & Grid Garden)",
+      "instructor": "Codepip",
+      "platform": "Codepip",
+      "type": "Practical"
+    }
+  ],
+  "Test Automation (Selenium)": [
+    {
+      "title": "Selenium WebDriver with Java - Beginner to Advanced",
+      "instructor": "Rahul Shetty",
+      "platform": "Udemy",
+      "type": "Paid"
+    },
+    {
+      "title": "Selenium Webdriver with Python",
+      "instructor": "Test Automation University",
+      "platform": "TAU",
+      "type": "Free"
+    },
+    {
+      "title": "Automated Testing Projects on Real Sites",
+      "instructor": "Dave Haeffner",
+      "platform": "The Internet (Herokuapp)",
+      "type": "Practical"
+    }
+  ],
+  "JIRA & Agile PM": [
+    {
+      "title": "Agile with Atlassian Jira",
+      "instructor": "Atlassian",
+      "platform": "Coursera",
+      "type": "Free/Audit"
+    },
+    {
+      "title": "Jira Beginner Tutorial - Learn Jira from Scratch",
+      "instructor": "Alex Ortiz",
+      "platform": "YouTube",
+      "type": "Free"
+    },
+    {
+      "title": "Agile Scrum Crash Course + Jira Hands-on",
+      "instructor": "Valentin Despa",
+      "platform": "Udemy",
+      "type": "Paid"
+    }
+  ]
+}

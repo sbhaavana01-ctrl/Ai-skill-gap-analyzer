@@ -1,0 +1,14 @@
+# Render Blueprint specification file
+# For details, see https://render.com/docs/blueprints
+services:
+  - type: web
+    name: ai-skill-gap-analyzer
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    plan: free # Deploys onto Render's free server tier
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.2
+      - key: PORT
+        value: 5000

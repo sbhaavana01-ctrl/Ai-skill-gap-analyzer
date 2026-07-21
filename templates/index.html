@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}Analyze Your Skill Gaps - AI Skill Gap Analyzer{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <h1 class="hero-title">Close the Gap. <br>Build Your <span class="gradient-text">Roadmap</span>.</h1>
+    <p class="hero-subtitle">Upload your resume or list your skills to compare against industry requirements and instantly receive a personalized week-by-week learning plan.</p>
+</div>
+
+{% if error %}
+<div class="alert-banner error-alert">
+    <i class="fa-solid fa-triangle-exclamation alert-icon"></i>
+    <div class="alert-content">
+        <h4 class="alert-title">Analysis Failed</h4>
+        <p class="alert-text">{{ error }}</p>
+    </div>
+</div>
+{% endif %}
+
+<div class="analyzer-card glass-panel">
+    <form action="/analyze" method="POST" enctype="multipart/form-data" id="analyzer-form">
+        <!-- Input Method Toggle -->
+        <div class="input-toggle-container">
+            <button type="button" class="toggle-btn active" id="toggle-text" onclick="switchInputMode('text')">
+                <i class="fa-solid fa-keyboard"></i> Type Skills
+            </button>
+            <button type="button" class="toggle-btn" id="toggle-file" onclick="switchInputMode('file')">
+                <i class="fa-solid fa-file-pdf"></i> Upload Resume (PDF)
+            </button>
+        </div>
+
+        <!-- Input Sections -->
+        <div class="input-section" id="text-input-section">
+            <label for="skills_text" class="input-label">Describe Your Skills & Experience</label>
+            <textarea id="skills_text" name="skills_text" class="input-field textarea-field" 
+                      placeholder="e.g., I know Python, Git, and have built a web application using Flask. I am also familiar with basic SQL databases and object-oriented programming."></textarea>
+            <span class="input-hint">Tip: The more detailed your description, the more accurate the TF-IDF match will be.</span>
+        </div>
+
+        <div class="input-section hidden" id="file-input-section">
+            <label class="input-label">Upload Your Resume (PDF only)</label>
+            <div class="file-drag-container" id="drop-zone">
+                <i class="fa-solid fa-cloud-arrow-up drag-icon"></i>
+                <p class="drag-text">Drag and drop your PDF resume here, or <span class="browse-link">browse</span></p>
+                <input type="file" id="resume_file" name="resume_file" accept=".pdf" class="file-input-hidden">
+                <p class="file-name-display" id="file-name-display">No file selected</p>
+            </div>
+            <span class="input-hint">Only PDF format is supported. Maximum file size: 5MB.</span>
+        </div>
+
+        <!-- Job Role Selection -->
+        <div class="input-section">
+            <label for="job_role" class="input-label">Select Your Target Job Role</label>
+            <div class="select-wrapper">
+                <select id="job_role" name="job_role" class="input-field select-field" required>
+                    <option value="" disabled selected>-- Choose a Job Role --</option>
+                    {% for role in roles %}
+                    <option value="{{ role }}">{{ role }}</option>
+                    {% endfor %}
+                </select>
+                <i class="fa-solid fa-chevron-down select-chevron"></i>
+            </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="form-submit-container">
+            <button type="submit" class="submit-btn" id="submit-btn">
+                <span class="btn-text">Analyze Skill Gap</span>
+                <i class="fa-solid fa-arrow-right btn-icon"></i>
+            </button>
+        </div>
+    </form>
+</div>
+
+<!-- Loading Overlay -->
+<div class="loading-overlay hidden" id="loading-overlay">
+    <div class="loader-content">
+        <div class="spinner"></div>
+        <h3 class="loader-title">Analyzing Profile...</h3>
+        <p class="loader-text">Extracting skills, vectorizing, and computing similarities...</p>
+    </div>
+</div>
+{% endblock %}

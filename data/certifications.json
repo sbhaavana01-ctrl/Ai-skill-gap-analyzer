@@ -1,0 +1,70 @@
+{
+  "Software Developer": [
+    "Oracle Certified Professional: Java SE Developer",
+    "Microsoft Certified: Azure Developer Associate",
+    "CIW Advanced HTML5 & CSS3 Specialist"
+  ],
+  "AI Engineer": [
+    "Google Cloud Professional Machine Learning Engineer",
+    "Microsoft Certified: Azure AI Engineer Associate",
+    "Intel Edge AI Certification"
+  ],
+  "Data Scientist": [
+    "IBM Data Science Professional Certificate",
+    "Google Cloud Professional Data Engineer",
+    "SAS Certified Professional Data Scientist"
+  ],
+  "Cybersecurity Analyst": [
+    "CompTIA Security+",
+    "Google Cybersecurity Professional Certificate",
+    "Certified Information Systems Security Professional (CISSP)"
+  ],
+  "Cloud Engineer": [
+    "AWS Certified Solutions Architect - Associate",
+    "Microsoft Certified: Azure Fundamentals",
+    "Google Cloud Associate Cloud Engineer"
+  ],
+  "DevOps Engineer": [
+    "AWS Certified DevOps Engineer - Professional",
+    "Certified Kubernetes Administrator (CKA)",
+    "HashiCorp Certified: Terraform Associate"
+  ],
+  "UI/UX Designer": [
+    "Google UX Design Professional Certificate",
+    "Interaction Design Foundation (IxDF) Certified Designer",
+    "Adobe Certified Professional in Graphic Design & Illustration"
+  ],
+  "Full Stack Developer": [
+    "Meta Full-Stack Developer Professional Certificate",
+    "Microsoft Certified: Azure Developer Associate",
+    "AWS Certified Developer - Associate"
+  ],
+  "Android Developer": [
+    "Associate Android Developer Certification by Google",
+    "Meta Android Developer Professional Certificate"
+  ],
+  "Data Analyst": [
+    "Google Data Analytics Professional Certificate",
+    "Microsoft Certified: Power BI Data Analyst Associate",
+    "CompTIA Data+"
+  ],
+  "Machine Learning Engineer": [
+    "AWS Certified Machine Learning - Specialty",
+    "Google Cloud Professional Machine Learning Engineer",
+    "TensorFlow Developer Certificate"
+  ],
+  "Backend Developer": [
+    "Meta Backend Developer Professional Certificate",
+    "Spring Certified Professional",
+    "Oracle Certified Professional: Java SE Developer"
+  ],
+  "Frontend Developer": [
+    "Meta Frontend Developer Professional Certificate",
+    "W3C Front-End Web Developer Professional Certificate"
+  ],
+  "QA Automation Engineer": [
+    "ISTQB Certified Tester Foundation Level (CTFL)",
+    "A4Q Certified Selenium Tester Foundation",
+    "Certified Software Manual/Automation Tester (CAST/CSTE)"
+  ]
+}
