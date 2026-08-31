@@ -4,7 +4,7 @@ services:
   - type: web
     name: ai-skill-gap-analyzer
     env: python
-    buildCommand: pip install -r requirements.txt
+    buildCommand: pip install --only-binary :all: -r requirements.txt
     startCommand: gunicorn app:app
     plan: free # Deploys onto Render's free server tier
     envVars:
